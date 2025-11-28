@@ -1,0 +1,13 @@
+db
+*.o
+*.elf
+*.map
+*.vpp
+*.trace
+*.vcd
+*.log
+de2i_150*
+!de2i_150*.sof
+!de2i_150*.qpf
+*.tcl*
+*.txt
